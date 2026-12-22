@@ -1,0 +1,6 @@
+verdict: breaking
+struct decoding of new version: strict
+storage types: Config (value, heuristic), DataKey (key, heuristic), Position (value, referenced)
+[breaking] storage/variant-removed: variant `DataKey::Counter` removed
+    hint: `Counter` looks renamed to `Count`. Variants are encoded by name, so entries stored under the old variant become unreachable.
+[safe] storage/variant-added: variant `DataKey::Count` added

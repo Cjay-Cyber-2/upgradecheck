@@ -1,0 +1,3 @@
+verdict: breaking
+[breaking] interface/function-removed: function `get` removed
+    hint: Callers and other contracts invoking it will fail.

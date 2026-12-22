@@ -1,0 +1,5 @@
+verdict: migration-required
+struct decoding of new version: strict
+storage types: Config (value, heuristic), DataKey (key, heuristic), Position (value, referenced)
+[migration-required] storage/field-added: field `paused: bool` added to `Config`
+    hint: Old entries lack this key and soroban-sdk 27 and older fail to decode them, even for an Option field. Migrate them.

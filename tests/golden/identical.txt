@@ -1,0 +1,4 @@
+verdict: compatible
+struct decoding of new version: strict
+storage types: Config (value, heuristic), DataKey (key, heuristic), Position (value, referenced)
+no differences found

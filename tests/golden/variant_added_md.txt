@@ -1,0 +1,7 @@
+## Upgradecheck: OK `compatible`
+
+Stored types compared: `Config` (value, heuristic), `DataKey` (key, heuristic), `Position` (value, referenced)
+
+| Severity | Scope | Change | Detail |
+|---|---|---|---|
+| safe | storage | `variant-added` | variant `DataKey::Pending` added |
