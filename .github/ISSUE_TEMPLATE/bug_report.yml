@@ -1,0 +1,36 @@
+name: Bug report
+description: Something in Upgradecheck is wrong or unexpected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Do **not** include secrets, seed phrases, or mainnet keys.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What went wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Commands, Wasm versions, and (sanitized) config.
+      placeholder: |
+        upgradecheck check --old ... --new ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Upgradecheck version / commit
+    validations:
+      required: true

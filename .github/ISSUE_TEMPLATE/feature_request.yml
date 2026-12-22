@@ -1,0 +1,29 @@
+name: Feature request
+description: Propose an improvement to Upgradecheck
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What pain does this solve for Soroban upgrades?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Desired behaviour, CLI surface, or API sketch.
+    validations:
+      required: true
+  - type: dropdown
+    id: complexity
+    attributes:
+      label: Suggested Wave complexity
+      options:
+        - Trivial (100)
+        - Medium (150)
+        - High (200)
+        - Unsure
+    validations:
+      required: true
