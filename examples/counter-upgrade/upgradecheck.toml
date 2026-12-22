@@ -1,0 +1,15 @@
+# Explicit storage types for the counter-upgrade example.
+# With soroban-sdk 28+, storage-only types may be absent from the Wasm spec;
+# pass --old-source / --new-source as well (see README).
+
+heuristics = true
+
+[[storage]]
+type = "DataKey"
+role = "key"
+kind = "persistent"
+
+[[storage]]
+type = "CounterConfig"
+role = "value"
+kind = "instance"
