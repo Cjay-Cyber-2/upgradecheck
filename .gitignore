@@ -1,0 +1,9 @@
+/target
+**/target
+node_modules/
+.env
+.env.*
+!.env.example
+*.swp
+.DS_Store
+test_snapshots/
